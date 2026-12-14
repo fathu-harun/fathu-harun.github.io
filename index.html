@@ -1,21 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title> Welcome to My Portfolio</title>
-    <meta name="viewport" content="width-device-width", initial-scale="1.0">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fathu Harun's portfolio - a coder building clean, useful digital experiences.">
+    <title>Fathu Harun | Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="banner" ></div>
-        <div class="navbar">
-            <!-- <img src="" alt=""> -->
-            <ul>
-                <li><a href="#">A</a></li>
-                <li><a href="#">B</a></li>
-                <li><a href="#">C</a></li>
-            </ul>
+    <div class="background-orb orb-one" aria-hidden="true"></div>
+    <div class="background-orb orb-two" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <a class="brand" href="#home" aria-label="Fathu Harun, back to home">FH<span>.</span></a>
+        <nav aria-label="Main navigation">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a class="header-button" href="#contact">Let's talk</a>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow"><span></span> Available for new projects</p>
+                <h1>Hi, I'm <em>Fathu</em><br>a creative coder.</h1>
+                <p class="hero-text">I turn ideas into thoughtful digital experiences with clean code, purposeful design, and a curious mind.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">→</span></a>
+                    <a class="button button-secondary" href="#about">More about me</a>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-label="Illustrated developer profile">
+                <div class="profile-card">
+                    <div class="code-window">
+                        <div class="window-dots"><i></i><i></i><i></i></div>
+                        <pre><span class="code-pink">const</span> developer = {
+  name: <span class="code-green">'Fathu'</span>,
+  loves: [<span class="code-green">'code'</span>, <span class="code-green">'design'</span>],
+  creates: <span class="code-blue">true</span>
+};</pre>
+                    </div>
+                    <div class="profile-badge">
+                        <div class="avatar">FH</div>
+                        <div>
+                            <strong>Fathu Harun</strong>
+                            <span>Developer &amp; problem solver</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-chip chip-top">HTML &amp; CSS</div>
+                <div class="floating-chip chip-bottom">Always learning</div>
+            </div>
+        </section>
+
+        <section class="stats" aria-label="Portfolio highlights">
+            <div><strong>Clean</strong><span>Code-first approach</span></div>
+            <div><strong>Curious</strong><span>Always exploring</span></div>
+            <div><strong>Creative</strong><span>Design-minded solutions</span></div>
+        </section>
+
+        <section class="about section" id="about">
+            <div class="section-heading">
+                <p class="section-kicker">About me</p>
+                <h2>Building with purpose,<br>learning with curiosity.</h2>
+            </div>
+            <div class="about-copy">
+                <p>I'm a developer who enjoys turning complex problems into simple, intuitive experiences. I care about the details that make software feel clear, fast, and welcoming.</p>
+                <p>My toolkit is always growing, but my approach stays the same: understand the problem, write thoughtful code, and keep improving.</p>
+                <div class="skill-list" aria-label="Skills">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Git</span><span>Responsive Design</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects section" id="projects">
+            <div class="section-heading project-heading">
+                <div>
+                    <p class="section-kicker">Selected work</p>
+                    <h2>Projects I've built.</h2>
+                </div>
+                <a href="https://github.com/fathu-harun" target="_blank" rel="noopener noreferrer">View GitHub <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card featured">
+                    <div class="project-preview preview-one">
+                        <span class="preview-label">Portfolio</span>
+                        <div class="mini-browser">
+                            <div class="mini-dots"><i></i><i></i><i></i></div>
+                            <div class="mini-layout">
+                                <div></div><div></div><div></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <p>Web Development</p>
+                        <h3>Personal Portfolio</h3>
+                        <span>A responsive home for my work, skills, and story.</span>
+                        <div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-preview preview-two">
+                        <span class="preview-label">Task Manager</span>
+                        <div class="task-list">
+                            <div><i></i><span></span></div>
+                            <div><i></i><span></span></div>
+                            <div><i></i><span></span></div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <p>JavaScript App</p>
+                        <h3>Task Flow</h3>
+                        <span>A clean, focused interface for organizing daily tasks.</span>
+                        <div class="tags"><span>JavaScript</span><span>UI/UX</span></div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-preview preview-three">
+                        <span class="preview-label">Weather App</span>
+                        <div class="weather-icon">☀</div>
+                        <div class="weather-lines"><i></i><i></i><i></i></div>
+                    </div>
+                    <div class="project-info">
+                        <p>API Integration</p>
+                        <h3>Sky Watch</h3>
+                        <span>A simple weather dashboard with live data and clear visuals.</span>
+                        <div class="tags"><span>API</span><span>JavaScript</span></div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div>
+                <p class="section-kicker">Get in touch</p>
+                <h2>Have an idea?<br>Let's make it happen.</h2>
+            </div>
+            <div class="contact-copy">
+                <p>I'm always open to interesting projects, collaborations, and conversations about code.</p>
+                <a class="button button-primary" href="https://github.com/fathu-harun" target="_blank" rel="noopener noreferrer">View my GitHub <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Fathu Harun. Designed with care.</p>
+        <div>
+            <a href="https://github.com/fathu-harun" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="#home">Back to top ↑</a>
         </div>
+    </footer>
 </body>
 </html>
